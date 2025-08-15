@@ -1,0 +1,244 @@
+{
+  "gyroscope": {
+    "-OXhPymLoPp0Xot4uXOq": {
+      "timestamp": "2025-08-15 21:09:46",
+      "x": 1.28,
+      "y": -0.31,
+      "z": 0.12
+    },
+    "-OXhPyqdHFQAZEbuds7y": {
+      "timestamp": "2025-08-15 21:09:48",
+      "x": 0.55,
+      "y": -0.61,
+      "z": -0.06
+    },
+    "-OXhPyusY2UHw6gOQVAs": {
+      "timestamp": "2025-08-15 21:09:48",
+      "x": -0.12,
+      "y": -0.85,
+      "z": 0.06
+    },
+    "-OXhPyzEA04TKE0poey0": {
+      "timestamp": "2025-08-15 21:09:48",
+      "x": 0.31,
+      "y": -0.67,
+      "z": 0.43
+    },
+    "-OXhPz31AU3lhaKEkOV7": {
+      "timestamp": "2025-08-15 21:09:49",
+      "x": 0.49,
+      "y": -0.55,
+      "z": 0.49
+    },
+    "-OXhPz7865PRS31ZYu3w": {
+      "timestamp": "2025-08-15 21:09:49",
+      "x": 0.18,
+      "y": -0.67,
+      "z": 0.24
+    },
+    "-OXhPzBEyXfs941wU9-Q": {
+      "timestamp": "2025-08-15 21:09:49",
+      "x": 0.06,
+      "y": -0.67,
+      "z": 0.24
+    },
+    "-OXhPzGzzsAXtVe_m_HR": {
+      "timestamp": "2025-08-15 21:09:49",
+      "x": 0.24,
+      "y": -0.55,
+      "z": 0.24
+    },
+    "-OXhPzLF3L6DRPU3lLTo": {
+      "timestamp": "2025-08-15 21:09:50",
+      "x": 0.18,
+      "y": -0.55,
+      "z": 0.06
+    },
+    "-OXhPzPRk_-mr4MQCPBQ": {
+      "timestamp": "2025-08-15 21:09:50",
+      "x": 0.06,
+      "y": -0.55,
+      "z": -0.12
+    },
+    "-OXhPzTSvFmB0HbBstn-": {
+      "timestamp": "2025-08-15 21:09:50",
+      "x": 0.06,
+      "y": -0.55,
+      "z": 0
+    },
+    "-OXhPzXrUddLSPj34Zjm": {
+      "timestamp": "2025-08-15 21:09:51",
+      "x": 0.06,
+      "y": -0.55,
+      "z": 0
+    },
+    "-OXhPzbBLL5Nn9D3Xs6g": {
+      "timestamp": "2025-08-15 21:09:51",
+      "x": -0.06,
+      "y": -0.61,
+      "z": 0
+    },
+    "-OXhPzfSg-_x89BIJ0uU": {
+      "timestamp": "2025-08-15 21:09:51",
+      "x": 0,
+      "y": -0.55,
+      "z": 0
+    },
+    "-OXhPzjY-EyoyirwJ_64": {
+      "timestamp": "2025-08-15 21:09:51",
+      "x": 0,
+      "y": -0.55,
+      "z": 0
+    },
+    "-OXhPznlYSbrYay3We--": {
+      "timestamp": "2025-08-15 21:09:52",
+      "x": -0.06,
+      "y": -0.61,
+      "z": 0.06
+    },
+    "-OXhPzrxiudon9dOl8AR": {
+      "timestamp": "2025-08-15 21:09:52",
+      "x": 0,
+      "y": -0.61,
+      "z": 0
+    },
+    "-OXhPzw02xZtrIPwjKTq": {
+      "timestamp": "2025-08-15 21:09:52",
+      "x": 0.06,
+      "y": -0.61,
+      "z": 0.06
+    },
+    "-OXhQ--Me0RhCeA_-LkB": {
+      "timestamp": "2025-08-15 21:09:52",
+      "x": 0.12,
+      "y": -0.61,
+      "z": 0.06
+    },
+    "-OXhQ-3XqACKMnqoFvHi": {
+      "timestamp": "2025-08-15 21:09:53",
+      "x": 0.06,
+      "y": -0.61,
+      "z": -0.06
+    },
+    "-OXhQ-7Zgk1Dsv4mg1gj": {
+      "timestamp": "2025-08-15 21:09:53",
+      "x": 0.06,
+      "y": -0.55,
+      "z": 0
+    },
+    "-OXhQ-BadtRW4a_JGOdy": {
+      "timestamp": "2025-08-15 21:09:53",
+      "x": 0.12,
+      "y": -0.55,
+      "z": 0
+    },
+    "-OXhQ-FlbCJlfMs9OLBe": {
+      "timestamp": "2025-08-15 21:09:53",
+      "x": 0.06,
+      "y": -0.55,
+      "z": -0.06
+    },
+    "-OXhQ-K9sEQstEp6Twd6": {
+      "timestamp": "2025-08-15 21:09:54",
+      "x": 0,
+      "y": -0.61,
+      "z": 0
+    },
+    "-OXhQ-OBonqb6mndMyoU": {
+      "timestamp": "2025-08-15 21:09:54",
+      "x": 0.06,
+      "y": -0.67,
+      "z": 0.06
+    },
+    "-OXhQ-SL0ppA4oLVD268": {
+      "timestamp": "2025-08-15 21:09:54",
+      "x": 0.12,
+      "y": -0.67,
+      "z": 0.06
+    },
+    "-OXhQ-X6yj-bGHuUpuNd": {
+      "timestamp": "2025-08-15 21:09:55",
+      "x": 0,
+      "y": -0.67,
+      "z": 0
+    },
+    "-OXhQ-aJlCgc4Hkp-iAe": {
+      "timestamp": "2025-08-15 21:09:55",
+      "x": 0,
+      "y": -0.61,
+      "z": 0
+    },
+    "-OXhQ-eNdLn8s-OyX7vz": {
+      "timestamp": "2025-08-15 21:09:55",
+      "x": 0,
+      "y": -0.61,
+      "z": 0
+    },
+    "-OXhQ08TIvMB1_OeoWEJ": {
+      "timestamp": "2025-08-15 21:09:55",
+      "x": 0,
+      "y": -0.61,
+      "z": 0
+    },
+    "-OXhQ0CkJW6IWvZL3LEt": {
+      "timestamp": "2025-08-15 21:09:57",
+      "x": 0,
+      "y": -0.49,
+      "z": -0.06
+    },
+    "-OXhQ0H-rMGjEB0ySAG0": {
+      "timestamp": "2025-08-15 21:09:58",
+      "x": 0,
+      "y": -0.49,
+      "z": -0.12
+    },
+    "-OXhQ0L6Bbu3VG5rTru3": {
+      "timestamp": "2025-08-15 21:09:58",
+      "x": -0.06,
+      "y": -0.49,
+      "z": -0.24
+    },
+    "-OXhQ0PNaAYOAosFmUBs": {
+      "timestamp": "2025-08-15 21:09:58",
+      "x": -0.06,
+      "y": -0.43,
+      "z": -0.37
+    },
+    "-OXhQ0TRtxyyHaAAXjCF": {
+      "timestamp": "2025-08-15 21:09:58",
+      "x": -0.06,
+      "y": -0.37,
+      "z": -0.43
+    },
+    "-OXhQ0XjI6fI_ENV1grT": {
+      "timestamp": "2025-08-15 21:09:59",
+      "x": -0.24,
+      "y": -0.37,
+      "z": -0.37
+    },
+    "-OXhQ0avE5JcXaCe7GIj": {
+      "timestamp": "2025-08-15 21:09:59",
+      "x": -0.37,
+      "y": -0.37,
+      "z": -0.43
+    },
+    "-OXhQ0f8iLFRTw1RW3te": {
+      "timestamp": "2025-08-15 21:09:59",
+      "x": -0.49,
+      "y": -0.31,
+      "z": -0.49
+    },
+    "-OXhQ0jSG0hBtbW4cDjj": {
+      "timestamp": "2025-08-15 21:10:00",
+      "x": -0.61,
+      "y": -0.31,
+      "z": -0.55
+    },
+    "-OXhQ0neaQ4jX_vZm-xn": {
+      "timestamp": "2025-08-15 21:10:00",
+      "x": -0.67,
+      "y": -0.37,
+      "z": -0.61
+    }
+  }
+}
